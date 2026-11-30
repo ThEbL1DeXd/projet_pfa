@@ -22,6 +22,10 @@ huggingface/
 # Résultats volumineux (garder les JSON de métriques, pas les poids)
 results/**/checkpoint-*/
 
+# Présentations locales
+docs/presentation*
+*presentation*
+
 # OS / éditeurs
 .DS_Store
 .idea/
