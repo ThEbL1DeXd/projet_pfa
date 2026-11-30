@@ -1,0 +1,28 @@
+# Environnements
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Modèles et caches lourds
+models/
+checkpoints/
+*.pt
+*.bin
+*.safetensors
+.cache/
+huggingface/
+
+# Résultats volumineux (garder les JSON de métriques, pas les poids)
+results/**/checkpoint-*/
+
+# OS / éditeurs
+.DS_Store
+.idea/
+.vscode/
