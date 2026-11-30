@@ -108,12 +108,12 @@ tests/      tests automatisés
 results/    sorties d'expériences (JSON de métriques, prédictions CSV, figures)
 ```
 
-## Équipe
+## Équipe (Binôme 5)
 
-| Membre | GitHub | Responsabilités principales |
-|--------|--------|-----------------------------|
-| Rim Bridila | [@YoonRim](https://github.com/YoonRim) | Corpus (darija), pipeline TF-IDF, protocole d'évaluation |
-| Abdellah Elouali | [@ThEbL1DeXd](https://github.com/ThEbL1DeXd) | Corpus (français et mixte), pipeline transformeur, agent minimal |
+| Membre | GitHub | Rôles officiels | Contributions partagées |
+|--------|--------|-----------------|-------------------------|
+| Abdellah Elouali | [@ThEbL1DeXd](https://github.com/ThEbL1DeXd) | **Chef de projet**, **Resp. évaluation** | Corpus (français/mixte + double annotation), protocole & évaluation, transformeur, agent minimal |
+| Rim Bridila | [@YoonRim](https://github.com/YoonRim) | **Resp. infrastructure**, **Resp. rapport** | Corpus (darija + double annotation), environnement/GitHub/Docker, TF-IDF, rédaction du rapport |
 
 ## Avancement et feuille de route
 

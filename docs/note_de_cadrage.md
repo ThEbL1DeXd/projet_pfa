@@ -90,13 +90,13 @@ results/      sorties d'expériences (métriques, figures)
 - Entraînement du transformeur possible sur CPU (600 exemples, textes courts) ; GPU optionnel (Colab).
 - Versions figées dans `requirements.txt`, graine globale fixée (42) pour la reproductibilité.
 
-## 6. Rôles
+## 6. Rôles (Binôme 5)
 
-| Membre | Responsabilités principales |
-|--------|-----------------------------|
-| **Rim Bridila** (@YoonRim) | Construction et annotation du corpus (darija), pipeline TF-IDF, protocole d'évaluation |
-| **Abdellah Elouali** (@ThEbL1DeXd) | Construction et annotation du corpus (français et mixte), pipeline transformeur, agent minimal |
-| **Les deux** | Double annotation, revue croisée de chaque pull request, analyse d'erreurs, rapport, présentation |
+| Membre | Rôles officiels | Responsabilités techniques principales |
+|--------|-----------------|----------------------------------------|
+| **Abdellah Elouali** (@ThEbL1DeXd) | **Chef de projet**, **Resp. évaluation** | Pilotage, protocole et scripts d'évaluation, métriques/tests statistiques, corpus (français/mixte), pipeline transformeur, agent minimal |
+| **Rim Bridila** (@YoonRim) | **Resp. infrastructure**, **Resp. rapport** | Environnement reproductible (Python/Docker/CI), gestion du dépôt GitHub, corpus (darija), pipeline TF-IDF, rédaction et structuration du rapport |
+| **Les deux** | — | Double annotation du corpus, revue croisée de chaque pull request, analyse d'erreurs, présentation |
 
 Règles de travail : une issue par tâche, une branche par issue, une pull request relue par l'autre membre avant fusion, **aucun commit direct sur `main`** (voir `CONTRIBUTING.md`). Chacun commite depuis son propre compte.
 
